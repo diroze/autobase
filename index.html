@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AUTOBASE — автомобильная энциклопедия и коллекция автомобилей.">
+  <title>AUTOBASE — автомобильный мир</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b0d12; --panel:#141821; --line:#272d39; --red:#e53945; --muted:#a7afbd; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial, sans-serif; background:radial-gradient(circle at 80% 0%,#29202a 0,transparent 35%),var(--bg); color:#fff; }
+    header, main, footer { width:min(1080px, calc(100% - 40px)); margin:auto; }
+    header { padding:28px 0; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); }
+    .logo { font-size:25px; font-weight:900; letter-spacing:1px; text-decoration:none; color:#fff; }
+    .logo span { color:var(--red); }
+    nav a, footer a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:14px; }
+    nav a:hover, footer a:hover { color:#fff; }
+    .hero { padding:100px 0 80px; }
+    .tag { color:var(--red); font-size:12px; letter-spacing:3px; font-weight:bold; }
+    h1 { font-size:clamp(42px,8vw,76px); line-height:.98; margin:18px 0; }
+    h1 span { color:var(--red); }
+    .lead { max-width:650px; color:var(--muted); font-size:18px; line-height:1.7; }
+    .links { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+    .button { display:inline-block; padding:14px 20px; border-radius:8px; background:var(--red); color:white; text-decoration:none; font-weight:bold; }
+    .button.secondary { background:var(--panel); border:1px solid var(--line); }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin:20px 0 70px; }
+    .card { padding:24px; border:1px solid var(--line); background:var(--panel); border-radius:14px; }
+    .card h2 { margin:0 0 10px; font-size:19px; }
+    .card p { color:var(--muted); line-height:1.6; margin:0; }
+    footer { border-top:1px solid var(--line); padding:25px 0 40px; color:var(--muted); font-size:13px; }
+    footer a { margin:0 16px 0 0; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="/">AUTO<span>BASE</span></a>
+    <nav><a href="#about">О приложении</a><a href="privacy.html">Конфиденциальность</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="tag">AUTOMOTIVE COLLECTION</div>
+      <h1>Мир автомобилей.<br><span>В одной коллекции.</span></h1>
+      <p class="lead">AUTOBASE — приложение для тех, кто интересуется автомобилями. Изучайте модели и производителей, собирайте собственный виртуальный гараж и открывайте игровые возможности.</p>
+      <div class="links">
+        <a class="button" href="#about">Узнать больше</a>
+        <a class="button secondary" href="privacy.html">Политика конфиденциальности</a>
+      </div>
+    </section>
+    <section id="about" class="cards">
+      <article class="card"><h2>Автомобильный каталог</h2><p>Знакомьтесь с автомобилями разных марок, их характеристиками и особенностями.</p></article>
+      <article class="card"><h2>Личный гараж</h2><p>Собирайте виртуальную коллекцию автомобилей и выбирайте любимые модели.</p></article>
+      <article class="card"><h2>Игровые режимы</h2><p>Пробуйте игровые активности и сравнивайте характеристики автомобилей.</p></article>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 AUTOBASE. Информация о приложении.</p>
+    <a href="privacy.html">Политика конфиденциальности</a>
+    <a href="mailto:REPLACE_WITH_SUPPORT_EMAIL">Связаться с разработчиком</a>
+  </footer>
+</body>
+</html>
